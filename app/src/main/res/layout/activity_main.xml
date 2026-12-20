@@ -276,12 +276,13 @@
             android:textSize="12sp" />
 
         <TextView
+            android:id="@+id/mainCredit"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="30dp"
             android:gravity="center"
-            android:text="This app was made by Deon · @deepak.deon"
-            android:textColor="#6E6E80"
+            android:text="This app was made by Deon"
+            android:textColor="#64B5F6"
             android:textSize="12sp" />
     </LinearLayout>
 </ScrollView>

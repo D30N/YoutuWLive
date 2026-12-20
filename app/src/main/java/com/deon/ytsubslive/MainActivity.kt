@@ -8,6 +8,7 @@ import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.RectF
 import android.graphics.Typeface
+import android.net.Uri
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -74,6 +75,16 @@ class MainActivity : Activity() {
 
         val openSettings = View.OnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
+        }
+        val mainCredit = findViewById<TextView>(R.id.mainCredit)
+        mainCredit.paintFlags =
+            mainCredit.paintFlags or android.graphics.Paint.UNDERLINE_TEXT_FLAG
+        mainCredit.setOnClickListener {
+            runCatching {
+                startActivity(
+                    Intent(Intent.ACTION_VIEW, Uri.parse("https://deepakdeon.in"))
+                )
+            }
         }
         findViewById<ImageButton>(R.id.btnSettings).setOnClickListener(openSettings)
         findViewById<Button>(R.id.btnSetup).setOnClickListener(openSettings)

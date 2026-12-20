@@ -64,7 +64,7 @@ class SettingsActivity : Activity() {
                 startActivity(
                     android.content.Intent(
                         android.content.Intent.ACTION_VIEW,
-                        android.net.Uri.parse("https://deepakdeon.github.io")
+                        android.net.Uri.parse("https://deepakdeon.in")
                     )
                 )
             }
